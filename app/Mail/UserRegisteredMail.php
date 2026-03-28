@@ -35,7 +35,7 @@ class UserRegisteredMail extends Mailable
     {
         return $this
             ->subject( ns()->option->get( 'ns_notifications_registrations_administrator_email_title', __( '[VCF Consignment] A New User Has Registered' ) ) )
-            ->from( ns()->option->get( 'ns_store_email', 'notifications@nexopos.com' ) )
+            ->from( ns()->option->get( 'ns_store_email', 'notifications@vcfed.org' ) )
             ->markdown('mails/user-registered-mail');
     }
 }

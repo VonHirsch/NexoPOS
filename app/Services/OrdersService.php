@@ -414,7 +414,7 @@ class OrdersService
         if ( count( $taxes ) > 0 ) {
             foreach ( $taxes as $tax ) {
                 $orderTax = new OrderTax;
-                $orderTax->tax_name = $tax[ 'tax_name' ];
+                $orderTax->tax_name = $tax[ 'name' ];
 
                 /**
                  * in case the tax value is not provided,
@@ -429,7 +429,7 @@ class OrdersService
                 );
 
                 $orderTax->rate = $tax[ 'rate' ];
-                $orderTax->tax_id = $tax[ 'tax_id' ];
+                $orderTax->tax_id = $tax[ 'id' ];
                 $orderTax->order_id = $order->id;
                 $orderTax->save();
 

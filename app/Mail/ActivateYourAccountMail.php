@@ -32,7 +32,7 @@ class ActivateYourAccountMail extends Mailable
     {
         return $this
             ->subject( ns()->option->get( 'ns_notifications_registrations_user_activate_title', __( '[VCF Consignment] Activate Your Account' ) ) )
-            ->from( ns()->option->get( 'ns_store_email', 'notifications@nexopos.com' ) )
+            ->from( ns()->option->get( 'ns_store_email', 'notifications@vcfed.org' ) )
             ->markdown( 'mails/activate-your-account-mail' );
     }
 }

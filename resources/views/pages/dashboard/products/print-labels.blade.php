@@ -245,6 +245,7 @@ Vue.component( 'label-printing', {
                 type: 'number',
                 label: 'Horizontal Padding (pixels)',
                 name: 'horizontal_padding',
+                value: 25
             }, {
                 type: 'number',
                 label: 'Barcode Height (pixels)',

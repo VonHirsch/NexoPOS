@@ -32,7 +32,7 @@ class WelcomeMail extends Mailable
     {
         return $this
             ->subject( ns()->option->get( 'ns_notifications_registrations_user_email_title', __( '[VCF Consignment] Your Account Has Been Created' ) ) )
-            ->from( ns()->option->get( 'ns_store_email', 'notifications@nexopos.com' ) )
+            ->from( ns()->option->get( 'ns_store_email', 'notifications@vcfed.org' ) )
             ->markdown('mails/welcome-mail');
     }
 }
